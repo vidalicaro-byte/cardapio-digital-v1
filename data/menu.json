@@ -1,0 +1,78 @@
+{
+
+"theme": {
+    "primaryColor": "#ff6b00",
+    "secondaryColor": "#222222",
+    "backgroundColor": "#f5f5f5",
+    "textColor": "#333333",
+    "fontFamily": "Arial, sans-serif"
+  },
+
+
+
+
+  "restaurant": {
+  "name": "Hamburgueria do João",
+  "description": "Hambúrgueres artesanais feitos na hora",
+  "logo": "assets/images/logo.png",
+  
+  "address": "Aracaju - SE",
+"hours": "Ter a Dom • 18h às 23h",
+  
+"whatsapp": {
+  "display": "(11) 99999-9999",
+  "number": "5511999999999"
+},
+  "instagram": "@hamburgueriadojoao",
+
+  "gallery": [
+    "assets/images/gallery1.jpeg",
+    "assets/images/gallery2.jpeg",
+    "assets/images/gallery3.jpeg"
+    
+]
+},
+
+  "categories": [
+    {
+      "name": "Hambúrgueres",
+
+      "products": [
+        {
+        "id": 1,
+          "name": "X-Burger",
+          "description": "Hambúrguer artesanal, cheddar, alface e tomate",
+          "price": 25.90,
+          "image": "assets/images/xburger.jpg",
+          "badge": "🔥 Mais Vendido"
+
+        },
+
+        {
+          "id": 2,
+          "name": "X-Bacon",
+          "description": "Hambúrguer artesanal, bacon crocante e cheddar",
+          "price": 29.90,
+          "image": "assets/images/xbacon.jpg",
+            "badge": "⭐ Novo"
+          
+          
+        }
+      ]
+    },
+
+    {
+      "name": "Bebidas",
+
+      "products": [
+        {
+          "id": 10,
+          "name": "Coca-Cola",
+          "description": "Lata 350ml",
+          "price": 8,
+          "image": "assets/images/coca.jpg"
+        }
+      ]
+    }
+  ]
+}
